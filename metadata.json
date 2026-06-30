@@ -1,0 +1,6 @@
+{
+  "name": "Hotel RIM",
+  "description": "Premium landing page for RIM Hotel in Krasnodar, featuring cozy rooms, dynamic visual tour, pool, and sauna highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
